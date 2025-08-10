@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список найденных животных</title>
+    <link rel="stylesheet" href="result.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-texts">
+            <div class="logo">
+                <img src="images/fav-icon.png" width="70px" height="70px"/>
+                <h1>GetPetBack</h1>
+            </div>
+          
+            <nav>
+                <ul>
+                    <li class="menu"><a href="/">Главная</a></li>
+                    <li class="menu"><a href="/index.html#search">Поиск</a></li>
+                    <li class="menu"><a href="/add.html">Добавить питомца</a></li>
+                    <li class="menu"><a href="/index.html#review">Отзывы</a></li>
+                    <li class="menu"><a href="/login.html">Вход</a></li>
+                </ul> 
+            </nav>
+        </div>
+    </header>
+
+    <!-- search -->
+    <section class="search-animal">
+        <div class="option-search">
+            <h1 class="section-text">Быстрый поиск животных</h1>
+            <form>
+                <div class="field">
+                    <select class="options">
+                        <option value="distr">Район</option>
+                        <option value="district1">Калининский</option>
+                        <option value="district2">Адмиралтейский</option>
+                        <option value="district3">Кировский</option>
+                        <option value="district4">Выборгский</option>
+                    </select>
+
+                    <select class="options animal-opt">
+                        <option value="an">Вид животного</option>
+                        <option value="cat">Кот</option>
+                        <option value="dog">Собака</option>
+                        <option value="hamster">Хомяк</option>
+                        <option value="parrot">Попугай</option>
+                    </select>
+
+                    <button class="find"><a href="/result.html">Искать</a></button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- first page -->
+    <section class="table-info" id="table1">
+        <table>
+            <caption>Информация о животных</caption>
+            <thead>
+                <tr>
+                    <th width="110" height="70">Вид</th>
+                    <th>Фото</th>
+                    <th width="430">Доп Информация</th>
+                    <th width="150">Район</th>
+                    <th width="110">Дата</th>
+                    <th>Номер телефона</th>
+                </tr>   
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Кошка</td>
+                    <td><img src="images/cat1.jpg" alt=""></td>
+                    <td>Сидел около парка</td>
+                    <td>Калининский</td>
+                    <td>18.02.2024</td>
+                    <td>+7996(255)97-08</td>
+                </tr>
+                <tr>
+                    <td>Собака</td>
+                    <td><img src="images/dog2.jpg" alt=""></td>
+                    <td>Откликается на Шарик</td>
+                    <td>Выборгский</td>
+                    <td>18.02.2024</td>
+                    <td>+7996(255)97-08</td>
+                </tr>
+                <tr>
+                    <td>Попугай</td>
+                    <td><img src="images/parrot1.jpg" alt=""></td>
+                    <td>Много поет и разговаривает, нравится зеркало</td>
+                    <td>Кировский</td>
+                    <td>18.02.2024</td>
+                    <td>+7996(255)97-08</td>
+                </tr>
+                <tr>
+                    <td>Хомяк</td>
+                    <td><img src="images/hamster1.jpg" alt=""></td>
+                    <td>Очень пухлый, много ест, мягкий</td>
+                    <td>Девяткино</td>
+                    <td>18.02.2024</td>
+                    <td>+7996(255)97-08</td>
+                </tr>
+                <tr>
+                    <td>Собака</td>
+                    <td><img src="images/dog3.jpg" alt=""></td>
+                    <td>Громко лает, бегает за своим хвостом</td>
+                    <td>Девяткино</td>
+                    <td>18.02.2024</td>
+                    <td>+7996(255)97-08</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    
+    <!-- pagination -->
+    <section class="pagination">
+        <ul>
+            <li><a href="/result.html">1</a></li>
+            <li><a href="/result1.html">2</a></li>
+            <li><a href="/result2.html">3</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <div class="logo">
+            <div class="footer-logo">
+                <img src="images/fav-icon.png" width="70px" height="70px"/>
+                <h1>GetPetBack</h1>
+            </div>
+           
+        </div>
+        <div class="info-footer">
+            <div class="contacts">
+                <p class="email">Контакты:</p>
+                <div class="phone">
+                    <p class="em">Телефон:</p> 
+                    <p>8(800)123-45-67</p>
+                </div>
+
+                <div class="phone">
+                    <p class="em">Почта:</p> 
+                    <p>mail@getpetback.ru</p>
+                </div>
+            </div>
+    
+            <nav>
+                <p class="email">Навигация:</p>
+                <ul>
+                    <li><a href="/">Главная</a></li>
+                    <li><a href="/register.html">Регистрация</a></li>
+                    <li><a href="/account.html">Личный кабинет</a></li>
+                    <li><a href="/found.html">Найденные животные</a></li>
+                    <li><a href="/result.html">Поиск</a></li>
+                    <li><a href="">Авторизация</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+
+</body>
+</html>

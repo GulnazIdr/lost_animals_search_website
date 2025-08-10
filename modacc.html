@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кабинет модератора</title>
+    <link rel="stylesheet" href="modacc.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-texts">
+            <div class="logo">
+                <img src="images/fav-icon.png" width="70px" height="70px"/>
+                <h1>GetPetBack</h1>
+            </div>
+          
+            <nav>
+                <ul>
+                    <li class="menu"><a href="/">Главная</a></li>
+                    <li class="menu"><a href=/index.html#search>Поиск</a></li>
+                    <li class="menu"><a href="/add.html">Добавить питомца</a></li>
+                    <li class="menu"><a href=/index.html#review>Отзывы</a></li>
+                    <li class="menu">
+                        <img src="images/user-avatar.png" width="25" height="25" alt="">
+                        <p class="user-logged">Модератор</p>
+                    </li>
+                </ul> 
+            </nav>
+        </div>
+    </header>
+
+    <section class="posts">
+        <div class="sort">
+            <p class="sort-text">Сортировка</p>
+            <form>
+                <label class="lable-title" for="status">По статусу</label>  
+                <div class="mode" id="status">
+                    <div class="op">
+                        <label for="active">Активные</label>  
+                        <input class="option" type="radio" id="active" name="option">
+                    </div>
+               
+                    <div class="op">
+                        <label for="found">Найденные</label>  
+                        <input class="option" type="radio" id="found" name="option">
+                    </div>
+                    
+                    <div class="op">
+                        <label for="archive">В архиве</label>  
+                        <input class="option" type="radio" id="archive" name="option">
+                    </div>
+                
+                </div>
+
+                <label class="lable-title" for="date">По дате</label>
+                <div class="mode" id="date">
+                    <div class="op">
+                        <label for="active">⭣ Новые</label>  
+                        <input class="option" type="radio" id="active" name="option-d">
+                    </div>
+                  
+                    <div class="op">
+                        <label for="found">⭣ Старые</label>  
+                        <input class="option" type="radio" id="found" name="option-d">
+                    </div>
+                </div>
+
+                <button>Применить</button>
+            </form>
+        </div>
+
+        <div class="publications">
+            <div class="blocks">
+                <div class="block">
+                    <img class="animal" src="images/cat1.jpg">
+
+                    <div class="info-animal">
+                        <div class="status-block">
+                            <p class="status-post">Статус:</p>
+                            <p class="mod-post">модерация</p>
+                        </div>
+                        <p class="location">Найден в Калининском районе</p>
+                        <p class="location">Породистый. Отзывается на имя Мурка</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/dog1.jpg">
+
+                    <div class="info-animal">
+                        <div class="status-block">
+                            <p class="status-post">Статус:</p>
+                            <p class="mod-post">модерация</p>
+                        </div>
+                        <p class="location">Найден в Калининском районе</p>
+                        <p class="location">Породистый. Отзывается на имя Мурка</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/cat2.jpg">
+
+                    <div class="info-animal">
+                        <div class="status-block">
+                            <p class="status-post">Статус:</p>
+                            <p class="mod-post">модерация</p>
+                        </div>
+                        <p class="location">Найден в Калининском районе</p>
+                        <p class="location">Породистый. Отзывается на имя Мурка</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/dog2.jpg">
+
+                    <div class="info-animal">
+                        <div class="status-block">
+                            <p class="status-post">Статус:</p>
+                            <p class="mod-post">модерация</p>
+                        </div>
+                        <p class="location">Найден в Калининском районе</p>
+                        <p class="location">Породистый. Отзывается на имя Мурка</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/rabbit1.jpg">
+
+                    <div class="info-animal">
+                        <div class="status-block">
+                            <p class="status-post">Статус:</p>
+                            <p class="mod-post">модерация</p>
+                        </div>
+                        <p class="location">Найден в Калининском районе</p>
+                        <p class="location">Породистый. Отзывается на имя Мурка</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/parrot1.jpg">
+
+                    <div class="info-animal">
+                        <div class="status-block">
+                            <p class="status-post">Статус:</p>
+                            <p class="mod-post">модерация</p>
+                        </div>
+                        <p class="location">Найден в Калининском районе</p>
+                        <p class="location">Породистый. Отзывается на имя Мурка</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/cat3.jpg">
+
+                    <div class="info-animal">
+                        <div class="status-block">
+                            <p class="status-post">Статус:</p>
+                            <p class="mod-post">модерация</p>
+                        </div>
+                        <p class="location">Найден в Калининском районе</p>
+                        <p class="location">Породистый. Отзывается на имя Мурка</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/dog3.jpg">
+
+                    <div class="info-animal">
+                        <div class="status-block">
+                            <p class="status-post">Статус:</p>
+                            <p class="mod-post">модерация</p>
+                        </div>
+                        <p class="location">Найден в Калининском районе</p>
+                        <p class="location">Породистый. Отзывается на имя Мурка</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="logo">
+            <div class="footer-logo">
+                <img src="images/fav-icon.png" width="70px" height="70px"/>
+                <h1>GetPetBack</h1>
+            </div>
+           
+        </div>
+        <div class="info-footer">
+            <div class="contacts">
+                <p class="email">Контакты:</p>
+                <div class="phone">
+                    <p class="em">Телефон:</p> 
+                    <p>8(800)123-45-67</p>
+                </div>
+
+                <div class="phone">
+                    <p class="em">Почта:</p> 
+                    <p>mail@getpetback.ru</p>
+                </div>
+            </div>
+    
+            <nav>
+                <p class="email">Навигация:</p>
+                <ul>
+                    <li><a href="/">Главная</a></li>
+                    <li><a href="/register.html">Регистрация</a></li>
+                    <li><a href="/account.html">Личный кабинет</a></li>
+                    <li><a href="/found.html">Найденные животные</a></li>
+                    <li><a href="/result.html">Поиск</a></li>
+                    <li><a href="">Авторизация</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </footer>
+</body>
+</html>

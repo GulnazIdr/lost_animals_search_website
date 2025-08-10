@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #f8ffce;
+    font-family: 'Comfortaa';
+}
+
+/* header */
+header{  
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background-color: #dae49d;
+}
+
+.header-texts{
+    display: flex;
+    align-items: center; 
+    height: 100px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    margin-left: 130px;
+    margin-top: 9px;
+}
+
+h1{
+    text-align: center;
+    font-weight: normal;
+    font-size: 25px;
+}
+
+ul{
+    display: flex;
+    margin-left: 650px;
+    align-items: center;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: #000;
+}
+
+.menu{
+    margin-left: 25px;
+}
+
+/* register */
+
+.title-page{
+    margin-top: 50px;
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.field{
+    display: flex;
+    justify-content: center;
+    width: 500px;
+    height: 550px;
+    background: #fafcea;
+    border-radius: 20px;
+    margin-top: 60px;
+}
+
+.fils{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.check-policy{
+    display: flex;  
+    align-items: center;
+    margin-left: 10px;
+}
+
+.policy{
+    margin-left: 5px;
+}
+
+button{
+    border-radius: 20px;
+    background-color: #d2e371;
+    font-size: 20px;
+    margin-top: 40px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Comfortaa';
+}
+
+.type-text{
+    height: 40px; 
+    border-radius: 5px;     
+    border-color: #899345;
+    font-size: 18px;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+.register{
+    margin-left: 100px;
+    font-size: 18px;
+}
+
+/* footer */
+footer{
+    background-color: #dae49d;
+    height: 400px;
+}
+
+.info-footer{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 0px;
+    line-height: 23px;
+}
+
+footer ul{
+    display: inline;
+    margin-left: 0;
+    font-size: 18px;
+}
+
+footer nav{
+    margin-top: 50px;  
+}
+
+.contacts{
+    margin-top: 50px;
+    margin-left: 130px;
+}
+
+.phone{
+    display: flex;
+}
+
+.email{
+    margin-bottom: 20px;
+}
+
+.em{
+    font-weight: 550;
+    font-size: 18px;
+    margin-right: 5px;  
+}
+
+.footer-logo{
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+}
+
+footer h1{
+    font-size: 30px;
+}

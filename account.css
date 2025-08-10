@@ -1,0 +1,295 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+img{
+    border-radius: 15px;
+}
+
+body{
+    background-color: #f8ffce;
+    font-family: 'Comfortaa';
+}
+
+.information{
+    display: flex;
+    line-height: 40px;
+}
+
+.section-text{
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+
+button{
+    border-radius: 20px;
+    background-color: #d2e371;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Comfortaa';
+}
+
+/* header */
+header{  
+    background-color: #dae49d;
+    position:sticky;
+    z-index: 3;
+    top: 0;
+    /* width: 1635px; */
+}
+
+.header-texts{
+    display: flex;
+    align-items: center; 
+    height: 100px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    margin-left: 130px;
+}
+
+h1{
+    margin-left: 10px;
+    font-weight: normal;
+    font-size: 25px;
+}
+
+ul{
+    display: flex;
+    margin-left: 605px;
+    align-items: center;
+    list-style: none;
+}
+
+li:last-child{
+    display: flex;
+    align-items: center;
+}
+
+.user-logged{
+    margin-left: 5px;
+}
+
+.menu{
+    margin-left: 25px;
+}
+
+a{
+    text-decoration: none;
+    color: #000;
+}
+
+/* user-data */
+
+.user-name{
+    margin-left: 10px;
+}
+
+.user-data{
+    margin-left: 130px;
+    position:fixed;
+}
+
+.user-info{
+    display: flex;
+    align-items: center;
+    font-size: 23px;
+    margin-top: 50px;
+}
+
+.registr-date{
+    display: flex;
+}
+
+.text-r{
+    font-size: 15px;
+}
+
+.text-r:last-child{
+    margin-left: 5px;
+}
+
+.data{
+    display: flex;
+    align-items: center;
+}
+
+.text-in{
+    font-weight: 450;
+    font-size: 18px;
+}
+
+.article-added{
+    display: flex;
+}
+
+.animal-returned{
+    display: flex;
+}
+
+.number{
+    font-size: 18px;
+    margin-left: 5px;
+}
+
+.change{
+    font-size: 17px;
+    width: 150px;
+    height: 30px;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+
+/* articles */
+
+.articles{
+    background: #e6efa0;
+    width: 980px;
+    margin-left: 635px;  
+    margin-bottom: 60px;
+}
+
+h2{
+    text-align: center;
+    font-weight: normal;
+    font-size: 40px; 
+    margin-top: 50px;   
+}
+
+.text-block{
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 35px;
+    text-align: center;
+}
+
+.block{
+    margin-left: 30px;
+    margin-bottom: 35px;
+}
+
+.active1{
+    display: flex;
+    width: 900px;
+    background: #fcffea;
+    margin-bottom: 10px;
+    border-radius: 15px;
+}
+
+.extra-info{
+    margin-left: 30px;
+}
+
+.text-an{
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+.info-text{
+    line-height: 25px;
+    font-size: 17px;
+}
+
+.edit{
+    width: 200px;
+    height: 50px;
+}
+
+.delete{
+    width: 150px;
+    height: 50px;
+}
+
+.found button{
+    background-color: lightgray;
+    color: white;
+    cursor: default;
+}
+
+.found .active1{
+    background: lightgray;
+}
+
+.found img{
+    filter: brightness(50%);
+}
+
+.image-moderation .active1{
+    position: relative;
+    z-index: 0;
+}
+
+.moderation .active1{
+    background: lightgray;
+}
+
+.moderation .mod-animal{
+    filter: brightness(50%);
+}
+
+.img-wait{
+    position: absolute;
+    z-index: 1;
+    margin-left: 400px;
+    margin-top: 100px;
+    width: 80px;
+    height: 80px;
+}
+
+/* footer */
+footer{
+    background-color: #dae49d;
+    height: 400px;
+}
+
+.info-footer{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 0px;
+    line-height: 23px;
+}
+
+footer ul{
+    display: inline;
+    margin-left: 0;
+    font-size: 18px;
+}
+
+footer nav{
+    margin-top: 50px;  
+}
+
+.contacts{
+    margin-top: 50px;
+    margin-left: 130px;
+}
+
+.phone{
+    display: flex;
+}
+
+.email{
+    margin-bottom: 20px;
+}
+
+.em{
+    font-weight: 550;
+    font-size: 18px;
+    margin-right: 5px;  
+}
+
+.footer-logo{
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+}
+
+footer h1{
+    font-size: 30px;
+}

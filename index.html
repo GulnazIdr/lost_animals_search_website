@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-texts">
+            <div class="logo">
+                <img src="images/fav-icon.png" width="70px" height="70px"/>
+                <h1>GetPetBack</h1>
+            </div>
+          
+            <nav>
+                <ul>
+                    <li class="menu"><a href="/">Главная</a></li>
+                    <li class="menu"><a href=/index.html#search>Поиск</a></li>
+                    <li class="menu"><a href="/add.html">Добавить питомца</a></li>
+                    <li class="menu"><a href=/index.html#review>Отзывы</a></li>
+                    <li class="menu"><a href="/login.html">Вход</a></li>
+                </ul> 
+            </nav>
+        
+        </div>
+
+    </header>
+
+    
+
+
+    <section class="heading">
+        <div class="heading-section">
+            <div class="heading-content"> 
+                <h2>Пропавшие и<br>найденные<br>питомцы</h2>
+                <p class="description">Здесь размещаются объявления<br>потерянных и найденных животных.</p>
+                <p class="description text2">Нашли чьего-то питомца?<br>Напиши обьявление здесь!</p>
+                <a href="/add.html"><button class="write-button">Написать объявление</button></a>
+                <a href=/index.html#search><button class="find-button">Найти питомца</button></a>
+            </div>
+            <img class="main-picture" src="images/cat-header.png"/>
+        </div>
+    </section>
+
+
+    <section class="slider-of-animals">
+        <p class="section-text">Недавно найденные животные</p>
+        <div class="slider-wrapper">
+            <button id="prev-slide" class="slide-button material-symbols-rounded">chevron_left</button>
+            <div class="image-list">
+
+                <div class="example">
+                    <img src="images/cat1.jpg" class="image-item">
+                    <div class="content">
+                        <p class="item">Кот</p>
+                        <p class="title-animal">Была найдена на дороге <br> у метро Спортивная</p>
+                        <button style="width: 150px; height: 40px;">Подробнее</button>
+                    </div>
+                </div>
+             
+                <div class="example">
+                    <img src="images/dog1.jpg" class="image-item">
+                    <div class="content">
+                        <p class="item">Пёс</p>
+                        <p class="title-animal">Была найдена на стройке<br>в Девяткино</p>
+                        <button style="width: 150px; height: 40px;">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="example">
+                    <img src="images/hamster1.jpg" class="image-item">
+                    <div class="content">
+                        <p class="item">Хомяк</p>
+                        <p class="title-animal">Был найден около магазина «Пятерочка»</p>
+                        <button style="width: 150px; height: 40px;">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="example">
+                    <img src="images/rabbit1.jpg" class="image-item">
+                    <div class="content">
+                        <p class="item">Кролик</p>
+                        <p class="title-animal">Лежал на троутаре вдоль<br>проспекта Просвещения</p>
+                        <button style="width: 150px; height: 40px;">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="example">
+                    <img src="images/parrot1.jpg" class="image-item">
+                    <div class="content">
+                        <p class="item">Попугай</p>
+                        <p class="title-animal">Была найдена на дороге<br>у метро Горьковская</p>
+                        <button style="width: 150px; height: 40px;">Подробнее</button>
+                    </div>
+                </div>
+
+                <div class="example">
+                    <img src="images/cat2.jpg" class="image-item">
+                    <div class="content">
+                        <p class="item">Кот</p>
+                        <p class="title-animal">Была найдена на острове<br>Новая Голландия</p>
+                        <button style="width: 150px; height: 40px;">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+            <button id="next-slide" class="slide-button material-symbols-rounded">chevron_right</button>
+        </div>
+
+        <div class="slider-scrollbar">
+            <div class="scrollbar-track">
+                <div class="scrollbar-thumb"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-us">
+        <p class="section-text">О нас</p>
+
+        <div class="about-section">
+            <div class="content-about">
+                <div class="facts">
+                    <div class="fact">
+                        <img src="images/fact1.png" width="100px" height="100px"/>
+                        <p>Помогли найти > 500<br>животных</p>
+                    </div>
+                    <div class="fact2">
+                        <img src="images/fact2.png" width="100px" height="100px"/>
+                        <p>Более 3 лет способствуем<br>возвращению питомцев к хозяевам</p>
+                    </div>
+                    <div class="fact">
+                        <img src="images/fact3.png" width="100px" height="100px"/>
+                        <p>Бесплатно оказываются<br>все услуги</p>
+                    </div>
+                </div>
+        
+                <img class="boy" src="images/about-us.png">
+            </div>
+        </div>
+       
+    </section>
+
+    <section class="gallery-of-animals">
+
+        <p class="section-text">Недавно найденные животные</p>
+
+        <div class="gallery-section">
+            <div class="gallery">    
+                <div class="block">
+                    <img class="animal" src="images/cat1.jpg">
+
+                    <div class="info-animal">
+                        <p class="location">Найден в калининском районе</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/cat2.jpg">
+
+                    <div class="info-animal">
+                        <p class="location">Найден в калининском районе</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/cat3.jpg">
+
+                    <div class="info-animal">
+                        <p class="location">Найден в калининском районе</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/dog1.jpg">
+
+                    <div class="info-animal">
+                        <p class="location">Найден в калининском районе</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/dog2.jpg">
+
+                    <div class="info-animal">
+                        <p class="location">Найден в калининском районе</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="block">
+                    <img class="animal" src="images/dog3.jpg">
+
+                    <div class="info-animal">
+                        <p class="location">Найден в калининском районе</p>
+                        <p class="location">28.11.2024</p>
+                        <p class="number">+7996-255-97-08</p>
+                        <div class="line"></div>
+                        <div class="user-info">
+                            <img src="images/user-avatar.png"/>
+                            <p>Неизвестный</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="search-animal" id="search">
+        <p class="section-text">Быстрый поиск животных</p>
+        <form>
+            <div class="field">
+                <select class="options">
+                    <option value="distr">Район</option>
+                    <option value="district1">Калининский</option>
+                    <option value="district2">Адмиралтейский</option>
+                    <option value="district3">Кировский</option>
+                    <option value="district4">Выборгский</option>
+                </select>
+
+                <select class="options animal-opt">
+                    <option value="an">Вид животного</option>
+                    <option value="cat">Кот</option>
+                    <option value="dog">Собака</option>
+                    <option value="hamster">Хомяк</option>
+                    <option value="parrot">Попугай</option>
+                </select>
+
+                <button class="find" style="width: 250px; height: 90px;">Искать</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="review-scroller" id="review">
+        <p class="section-text">Отзывы владельцев питомцев</p>
+        
+        <div class="all">
+            <input checked type="radio" name="respond" id="desktop">
+            <article id="slider">
+                <input checked type="radio" name="slider" id="switch1">
+                <input type="radio" name="slider" id="switch2">
+                <input type="radio" name="slider" id="switch3">
+                <input type="radio" name="slider" id="switch4">
+                <input type="radio" name="slider" id="switch5">
+
+                <div id="slides">   
+                    <div id="overflow">
+                        <div class="image">
+                            <article class="block">
+                                <img src="images/rabbit1.jpg"/>
+                                <p class="review">Помогли найти моего любимого Йорки! Спасибо!</p>
+                                <div class="user-info">
+                                    <img src="images/boy-ava1.png"/>
+                                    <p>Иван</p>
+                                    <p class="location">28.11.2021</p>
+                                </div>
+                            </article>
+            
+                            <article class="block">
+                                <img src="images/dog1.jpg"/>
+                                <p class="review">Нашли мою собаку. Пропала давно, но жива и здорова!</p>
+                                <div class="user-info">
+                                    <img src="images/boy-ava2.png"/>
+                                    <p>Костя</p>
+                                    <p class="location">28.11.2021</p>
+                                </div>
+                            </article>
+            
+                            <article class="block">
+                                <img src="images/hamster1.jpg"/>
+                                <p class="review">Молодцы! Спасли моего хомяка!</p>
+                                <div class="user-info">
+                                    <img src="images/girl-ava1.png"/>
+                                    <p>Надя</p>
+                                    <p class="location">28.11.2021</p>
+                                </div>
+                            </article>
+            
+                            <article class="block">
+                                <img src="images/parrot1.jpg"/>
+                                <p class="review">Мой попугай нашелся! Спасибо сотрудникам</p>
+                                <div class="user-info">
+                                    <img src="images/boy-ava1.png"/>
+                                    <p>Владислав</p>
+                                    <p class="location">28.11.2021</p>
+                                </div>
+                            </article>
+            
+                            <article class="block">
+                                <img src="images/cat2.jpg"/>
+                                <p class="review">Сумела найти своего кота на сайте. Очень удобно, спасибо</p>
+                                <div class="user-info">
+                                    <img src="images/girl-ava2.png"/>
+                                    <p>Катя</p>
+                                    <p class="location">28.11.2021</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+            
+                </div>
+        
+                <div id="controls">
+                    <label for="switch1"></label>
+                    <label for="switch2"></label>
+                    <label for="switch3"></label>
+                    <label for="switch4"></label>
+                    <label for="switch5"></label>
+                </div>
+        
+                <div id="active">
+                    <label for="switch1"></label>
+                    <label for="switch2"></label>
+                    <label for="switch3"></label>
+                    <label for="switch4"></label>
+                    <label for="switch5"></label>
+                </div>
+            </article>
+        </div>
+     
+    </section>
+
+    <section class="subscription">
+        <p class="section-text">Подпишитесь на наши новости!</p>
+        <p class="dop" >Так вы поможете найти пропавших животных и вернуть их хозяевам</p>
+
+        <form>
+            <div class="field">
+                <div class="f1">    
+                    <div class="fields">
+                        <input class="type-text" type="text" name="email" size="44" placeholder="Ваша почта"/>
+                    </div>
+
+                    <div class="fields">
+                        <input class="type-checkbox" type="checkbox" name="policy"/>
+                        <p class="policy" >Согласие на обработку персональных данных</p>
+                    </div>
+                </div>
+           
+                <button class="send" style="width: 250px; height: 70px">Отправить</button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <div class="logo">
+            <div class="footer-logo">
+                <img src="images/fav-icon.png" width="70px" height="70px"/>
+                <h1>GetPetBack</h1>
+            </div>
+           
+        </div>
+        <div class="info-footer">
+            <div class="contacts">
+                <p class="email">Контакты:</p>
+                <div class="phone">
+                    <p class="em">Телефон:</p> 
+                    <p>8(800)123-45-67</p>
+                </div>
+
+                <div class="phone">
+                    <p class="em">Почта:</p> 
+                    <p>mail@getpetback.ru</p>
+                </div>
+            </div>
+    
+            <nav>
+                <p class="email">Навигация:</p>
+                <ul>
+                    <li><a href="/">Главная</a></li>
+                    <li><a href="/register.html">Регистрация</a></li>
+                    <li><a href="/account.html">Личный кабинет</a></li>
+                    <li><a href="/found.html">Найденные животные</a></li>
+                    <li><a href="/result.html">Поиск</a></li>
+                    <li><a href="">Авторизация</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </footer>
+
+</body>
+</html>
+
